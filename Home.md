@@ -1,4 +1,4 @@
 # Sample Spring Boot projects
 
-## Spring JPA
+## [Spring JPA](spring_jpa)
 Project that uses Spring Data with JPA.

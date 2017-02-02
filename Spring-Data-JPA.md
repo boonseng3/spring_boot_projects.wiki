@@ -1,4 +1,4 @@
-# Spring Jpa
+# Spring Data JPA
 
 ## User and Role entities
 Demonstrate JPA relationship and Entity Graph usage.
